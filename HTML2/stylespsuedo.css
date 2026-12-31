@@ -1,0 +1,14 @@
+h1::first-letter{
+    color: red;
+}
+h1::first-line{
+    color: blue;
+}
+h1::before{
+    content:"K";
+    color: blueviolet;
+}
+h1::after{
+    content: "hahah  ";
+
+}

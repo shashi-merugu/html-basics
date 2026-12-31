@@ -1,0 +1,26 @@
+h1:hover{
+    color: chartreuse;
+}
+div{
+    width: 100px;
+    height: 100px;
+    background-color: black;
+}
+
+div:hover{
+    width: 200px;
+    height: 200px;
+    background-color: red;
+}
+
+input:focus{
+    outline: 1px dotted red;
+    border: 1px dotted red;
+}
+input::placeholder{
+    color: red;
+}
+input{
+    color: red;
+}
+

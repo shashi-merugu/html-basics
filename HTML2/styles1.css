@@ -1,0 +1,23 @@
+s
+   
+   body>h1{
+    color: purple;
+}
+
+div p{
+    color: red;
+}
+
+div+p{
+    color: cadetblue;
+}
+
+div~p{
+    color: chartreuse;
+}
+div h1{
+    color: darkgreen;
+}
+ *{
+    color: deeppink;
+ }<--!-->
